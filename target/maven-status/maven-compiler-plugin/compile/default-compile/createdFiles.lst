@@ -1,0 +1,5 @@
+com\umc\cadastroalunos\dao\AlunoDAO.class
+com\umc\cadastroalunos\view\Main.class
+com\umc\cadastroalunos\controller\AlunoController.class
+com\umc\cadastroalunos\model\Aluno.class
+com\umc\cadastroalunos\util\ConexaoDB.class
